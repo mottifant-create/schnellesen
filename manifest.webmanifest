@@ -1,0 +1,29 @@
+{
+ "name": "Schnelllesen",
+ "short_name": "Schnelllesen",
+ "description": "Wort für Wort schneller lesen: PDF, Word, EPUB, Text und Markdown, offline auf dem Gerät.",
+ "lang": "de",
+ "start_url": "./",
+ "scope": "./",
+ "display": "standalone",
+ "background_color": "#f7f5f0",
+ "theme_color": "#f7f5f0",
+ "icons": [
+  {
+   "src": "icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png"
+  },
+  {
+   "src": "icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png"
+  },
+  {
+   "src": "icon-maskable-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "maskable"
+  }
+ ]
+}
